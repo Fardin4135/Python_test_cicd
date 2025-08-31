@@ -7,9 +7,10 @@ class test_calculator(unittest.TestCase):
         self.assertEqual(obj.add(), 4)
     
     def test_sub(self):
-        obj = calculator(2,2)
-        self.assertEqual(obj.sub(), 0)
+        obj = calculator(3,2)
+        self.assertEqual(obj.sub(), 1)
         
     def div_test(self):
         obj = calculator(2,2)
+
         self.assertEqual(obj.div(), 1)
